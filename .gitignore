@@ -1,0 +1,21 @@
+# Roblox
+*.rbxlx.lock
+*.rbxl.lock
+*.lock
+*.rbxl
+*.rbxlx
+
+# Universal
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Node (for Rojo/Wally if used later)
+node_modules/
+dist/
+build/
+*.log
+.env*
